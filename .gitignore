@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+
+# Dataset
+data/raw/
+
+# Processed dataset
+data/processed/
+
+# Results
+results/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store

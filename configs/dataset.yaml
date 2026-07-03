@@ -1,0 +1,27 @@
+# configs/dataset.yaml
+# InfraredSolarModules — YOLO detection format
+# Laukik Saxena | 23102027
+
+# Paths — stepping out of the configs folder to find data
+path: ../data/processed
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 11
+
+# Class names (index 0..10 — No-Anomaly is excluded from detection labels;
+# it is the background / negative class)
+names:
+  0: Cell
+  1: Cell-Multi
+  2: Cracking
+  3: Hot-Spot
+  4: Hot-Spot-Multi
+  5: Shadowing
+  6: Diode
+  7: Diode-Multi
+  8: Vegetation
+  9: Soiling
+  10: Offline-Module
